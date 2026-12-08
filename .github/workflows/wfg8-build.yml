@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - '.github/workflows/wfg8-build.yml'
+  pull_request:
+    paths:
+      - '.github/workflows/wfg8-build.yml'
 
 permissions:
   contents: read

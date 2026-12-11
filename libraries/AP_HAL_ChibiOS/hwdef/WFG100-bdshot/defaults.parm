@@ -1,0 +1,2 @@
+# Inherit WFG100 parameter defaults and keep the -bdshot target in sync.
+@include ../WFG100/defaults.parm
